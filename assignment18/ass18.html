@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>College Admission</title>
+
+    <style>
+
+        body {
+            font-family: Arial;
+        }
+
+        .container {
+            width: 80%;
+            margin: auto;
+        }
+
+        header {
+            background-color: navy;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            border: 1px solid black;
+            padding: 10px;
+            text-align: center;
+        }
+
+        fieldset {
+            margin-top: 20px;
+        }
+
+        footer {
+            background-color: navy;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            margin-top: 20px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>ABC College</h1>
+            <h3>Admission Open 2026</h3>
+        </header>
+
+        <h2>Courses and Fees</h2>
+
+        <table>
+
+            <tr>
+                <th>Course</th>
+                <th>Seats</th>
+                <th>Fees</th>
+            </tr>
+
+            <tr>
+                <td>B.Tech CSE</td>
+                <td>120</td>
+                <td>90000</td>
+            </tr>
+
+            <tr>
+                <td>BCA</td>
+                <td>60</td>
+                <td>45000</td>
+            </tr>
+
+        </table>
+
+        <h2>Admission Form</h2>
+
+        <form>
+
+            <fieldset>
+
+                <legend>Student Details</legend>
+
+                Name:
+                <input type="text" required>
+
+                <br><br>
+
+                Email:
+                <input type="email" required>
+
+                <br><br>
+
+                Select Course:
+
+                <select>
+                    <option>B.Tech CSE</option>
+                    <option>BCA</option>
+                </select>
+
+                <br><br>
+
+                Why do you want to join?
+
+                <br>
+
+                <textarea rows="4" cols="30"></textarea>
+
+                <br><br>
+
+                <button type="submit">Apply Now</button>
+
+            </fieldset>
+
+        </form>
+
+        <footer>
+            Copyright 2026 ABC College
+        </footer>
+
+    </div>
+
+</body>
+</html>
